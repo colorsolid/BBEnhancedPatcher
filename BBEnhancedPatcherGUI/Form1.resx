@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="toolTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="appPathInfoLink.ToolTip" xml:space="preserve">
+    <value>You should have a copy of the CUSAXXXXX-app pkg (full game) extracted.
+Check the filelist.txt included alongside this tool for an exact list of files that
+are necessary for the patcher to work, if you would prefer not to keep an
+unpacked copy of the entire game.
+
+Point this to the dvdroot_ps4 directory of the extracted files. These files should
+not already contain files from the enhanced mod, but they can contain the files 
+from the CUSAXXXXX-patch pkg. If these patch files are already included in this 
+directory, then the Game Patch Path below should be left blank. This directory 
+can also contain files from other mods.</value>
+  </data>
+  <data name="patchPathInfoLink.ToolTip" xml:space="preserve">
+    <value>This path is optional. Leave this blank if the game files are in a single folder.
+
+If you have a the CUSAXXXXX-patch pkg extracted and kept separate from the
+CUSAXXXXX-app files, then point this to the dvdroot_ps4 folder of the patch files.
+The files in this path should not already contain files from the enhanced mod.</value>
+  </data>
+  <data name="linkLabel1.ToolTip" xml:space="preserve">
+    <value>This path is optional.
+
+If you keep your mod files separate from the game files, then point this to the 
+dvdroot_ps4 folder where your other mods are kept. For example, the folder
+created by the mod manager. This folder should not already contain files from
+the enhanced mod.</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAHyAAAAEAIAAoEAAAFgAAACgAAAAfAAAAQAAAAAEAIAAAAAAAgA8AAMMOAADDDgAAAAAAAAAA
+        AAA2Pen/OkLv/zpB7/85QO//OUHu/zlC7v83Qe//SU7l/2lq4/9rauX/amnl/2hq5P9qbOb/aWvl/2lq
+        5f9lZOD/amvk/2xt5f9qa+T/a2zl/21u5f9rbOb/aGrl/5x3lP/gjFT/34tY/96LWP/ejFn/34tY/+CL
+        V//MgFr/Pkfx/0RO+v9DTPr/Qkv3/0NN+P9CTff/QEz4/1Ze7v96fPH/eXvy/3l58v97ffP/fH/z/3t+
+        8f96ffL/dXfs/3t98v97fPP/enzz/3t98/9+gfT/fH/z/3p+9f+shpv/9pxb//ScX//0nV//85xf//Oc
+        X//1nV//35Jg/z5H8P9DTvr/Q035/0JN9/9CTff/RFD5/0JO+f9aY/D/g4f2/4GE9f9+gfP/goX2/4OG
+        9v+BhPT/gIP0/3p+7/+BhPb/foH2/36B9f9+gfT/gIT1/4KG9f99gvb/rYqe//agXv/0nmL/9J1h//Wd
+        YP/znV//9p9h/+GVZP9BSvD/RlH6/0FL9f8/Sfb/PUX1/0JO9P9FUfj/WWDu/3+D8v99gfL/gIP1/4aJ
+        9/+DhfX/foHy/3x+8v90d+z/foHy/4OG9f+EiPX/hon3/4WI9f+Bg/P/eXzy/6yHnf/znFv/8Zpe//Sb
+        YP/2nGH/9J1e//aeX//hlWL/Qkzu/0RP9v8+SPP/QUv2/0NN+P9DTvj/Qk34/1de7f97f+//e33x/3x+
+        8/+AgfT/fn/z/3p98f93evH/c3br/3t98v98fvD/f4L0/4aI9/9+gPP/e3zy/3h58/+vhp//9p5b//We
+        X//0nWD/9Jxg//efYP/5oF//4ZVh/0NL8f9HUfv/RlH5/0dU9/9GUfj/RVH5/0NQ+P9ZYu7/gYbz/4GG
+        9f+AhPX/foDz/4SH9v+Ch/f/gIX1/32B7v+DiPX/gYb0/4CE9v+Fifb/gob1/4CE9v99gvb/soyh//ef
+        XP/1oF7/9qBg//WfYP/4oWD/+aJf/+GaYP9GUO//SVX3/0hU9/9JVff/SFT1/0lU9v9HVPb/XWbu/4WJ
+        9P+Gi/X/hYn1/4SG9P+GifX/hIj1/4WJ9P+BhO//h4v1/4aK9v+FiPX/iIv0/4mM9f+EiPT/gIb1/7GQ
+        ov/zpWL/8qVl//KhY//zpGb/9Kdn//WoZf/en2P/oXiG/62Ahf+tgof/rICJ/6yCiP+ugof/r4GG/3GM
+        tP85qvL/Pazx/zqr8f86qfL/O6zx/zys8P88qvD/O6Xs/z2s8f88rfL/O6zw/zys8P8+rfH/O6zw/zes
+        8v+Mnpz/5aFY/+OjW//jn1n/5aNc/+SlWv/lp1n/0Zxd/+WhVf/8rlP//K5U//qtVP/6rVT/+q5V//yt
+        Uf+Is5z/FtH6/xrQ+P8Yzvn/Gsv5/xvR+f8d0Pr/Hc/4/x3I8/8f0/r/H9P6/x3S+f8e0Pn/HtH4/xzT
+        +P8a0/r/ibWb//qtUv/4sFb/97FV//m0Vv/4tVT/+bdU/+CrWP/kpVv/+7FY//qvWP/5rln/+a5Y//mu
+        WP/6rlX/i7ae/x3T+v8g0/n/HtD6/yHO+f8g0/j/I9P4/yLR+P8hyvP/ItT4/yPT+P8j0/j/JdP5/yPT
+        +P8g1Pj/HdP6/4u3nP/7sVP/+LNX//i1Vf/5t1X/+rlV//q6Vf/isFn/5Kha//uyV//6sVf/+rBZ//mv
+        WP/5sVf/+7BU/422nv8g1Pv/I9X5/yHP+f8fzvj/ItP5/yXV+P8k0/j/JMrz/yXU+P8k1Pj/JdL5/yHP
+        +P8k0/j/Itb4/x/U+v+MuJ3/+7FT//i1V//3uFb/+bpV//u7VP/7vVT/4rJX/+GnWf/2s1f/9bJZ//i0
+        Xv/4s17/9bFb//mwV/+Otp7/I9H5/ybO9/8izfj/JdD3/yzV+f802Pn/LNb5/yfM9f8p1fn/KdT4/yvS
+        +P8j0fn/ItH3/yfT+P8n1Pr/j7mg//iyWf/2t1r/9LdV//e6Vv/3vFb/+L1V/+CyVv/dpVT/8bFR//Gw
+        Uv/0slb/9LFW//KvVf/2rlH/irOd/xzJ+f8fzPf/H834/yDL+P8iz/j/I875/x/N9/8gxPT/Ic35/yHN
+        +P8hzff/I874/yHN9/8gyvj/H836/4u2m//2sE//87NS//O0Uv/ztFH/8rRR//S1Uf/dq1X/5LNZ//rA
+        Vf/5vlX/+btW//i5Vv/5uVb/+7hS/427nv8e0/r/I9P5/yPQ+P8k0vf/ItL4/yLS+f8g0Pn/Icj0/yLT
+        +f8j0/n/I9P5/yTP9/8izvf/INL4/x3S+f+NvZz//bpS//m6VP/4vlb/+b5V//m8Vf/6vlT/4rNY/+W2
+        Wf/6wlb/+cFW//m+Vv/4vFX/+bxV//u7VP+Pvp//IdT6/yXV+f8k0/j/KNT4/yjV+f8j1Pn/I9P5/yTL
+        9P8j1fn/JdP5/yTS+v8n0vr/JdP5/yLT+f8e0/r/jb6c//28Uv/5vFT/971V//jAVv/5vlX/+r9U/+O2
+        WP/dul7/8cZb//HEXP/wv1v/771a//DBW//zw1r/ksKh/zTW+P821vj/LtT3/y3U+P8y1/j/NNn4/zPX
+        +P8xzfH/Mtb3/zXZ+f8y1/n/MNX4/zDW+P801/j/Mtf5/4/DoP/yxVn/78Nb/+28Wv/uvFf/78Na/+/E
+        Wv/ZuV7/cnDD/3h1yP92c8j/dHHH/3Zyx/91csj/dXLH/0uD1f8bo/P/HqT1/xqh9v8bn/X/HaL1/x6k
+        9P8dofT/Hqjw/xrA8/8bwPT/G770/xi59P8ZuvP/G7zz/xy88v8zsdf/RLbJ/0K2y/9Dtsn/QrfI/0G7
+        yv9AvMv/ParH/1lf8f9gZPv/XmL6/1th+P9bYff/XWH6/1xh+v83dvH/Cpn3/wyZ+f8Nlvn/DpL3/w2Z
+        +f8LnPn/DZv5/xCm9v8Ixfr/B8X7/wrD+f8Kvvj/BsX5/wfH+f8Ix/j/Dbz0/wbF/P8ExPz/B8P9/wTG
+        /f8Fx/z/BMj8/wi29P9dZO7/ZWr4/2Rp9v9iZ/T/YWf1/2Rq9/9mavj/PXrw/w2c+P8Om/j/EZn5/xab
+        +f8On/n/DaH4/w2f+f8RrPX/C8r6/wrJ+/8MyPr/EMb4/wnM+P8Izfn/Cc35/xDC8/8Ky/r/CMn4/wnI
+        +f8Jy/r/CMr6/wjM+v8LvPL/ZGrv/2hu9/9lavX/Zmvy/25y9v9vdPf/cHP3/z6B8P8NoPj/D6H6/w+e
+        +P8ToPj/EKT5/xGm+f8Ppfn/FLH1/xDO+f8Pzvn/Dsr5/wrG+P8Myfn/Ds35/xDN9/8TwvP/D8z5/w7O
+        +v8MzPn/Dc35/wzN+v8Mz/v/Dr7y/2tu6v9ucvH/aGrw/3F09P94ffX/fH/z/3p78/9Egu7/Fp74/xSf
+        +P8Qn/n/FJ74/x+j+P8fpPj/GqP4/xuv9P8jz/r/Isz5/xrG+f8Sxvj/GMj4/yHM+f8jzff/IL/y/yPI
+        +P8hyfn/F8j4/xvI+P8byPn/HMj6/xm48f9vcOv/dnn0/3N28/9zdvP/dHf1/3V69P92efP/RH/v/w2d
+        +P8Onfj/E5v3/xGa+P8OoPn/C6P3/wyf9/8brPX/IM75/yDN+P8gz/j/Ic35/x/O+f8h0Pn/Ic73/xnA
+        8v8Nyvj/D8r5/w/I+f8Jx/f/Ccj4/wnG+f8Mt/H/d3vu/4GF9/+AhPb/fYD1/36C9v9+gvX/f4D0/0iG
+        7/8MoPj/DqT4/xGi9/8Xofj/Dab6/w6n+v8QpPn/HbP0/yPT+f8k0fr/I9P5/yXR+f8l0/r/JdL6/yXT
+        +f8axfH/C8/4/w3P+f8SzPn/Csz4/wjO+P8Izvj/DLzx/3yB7/+Gifn/hYj3/4SH9v+Hivf/iIv4/4eH
+        9v9NjvD/Cqf5/w2o+f8Opfj/FaT4/xCm+v8OqPr/EKf6/yG59v8m2fr/Jdj6/yfY+f8p1/n/KNn6/yXZ
+        +v8l2Pn/Gsnz/wvP+v8M0Pr/Ec/6/w3O+f8K0fr/CtH6/wy+8v96fuf/hIfv/4KF8P+Ag+//goTu/4SI
+        7v+Ehu7/Uono/yed7/8qne//JJju/ymU7f8xnPD/MJ7u/ymb7v8toOv/NLLw/zey8P84sfD/NbDw/zKx
+        8f81svH/NLHw/y+o7P8ss+7/K7Pu/yqy7v8pse3/KLLu/yiy7/8ho+f/XmDo/2Rk8P9kZfD/ZGXu/2Rm
+        7/9maPD/Zmjw/2Vs6f9yeO7/cnnu/3B57/9wd+7/cnru/3F57/9tde7/UVvq/z9P9P9AUPT/P0/0/z5P
+        9P89T/X/Pk71/z5M9P9MV+v/YWjv/19n7/9dZu3/XWbt/19n8P9gZ+//WmHo/2Vo7/9oavj/Zmn1/2hs
+        9P9sb/f/a272/2tv9/9tc+7/f4P1/4CE9f+Ag/b/gYP1/4KF9v+Chff/gIL2/1ti7/9GU/j/R1X6/0ZU
+        +f9GVPj/RFT6/0VU+v9EUvn/VF3w/2tv9v9obff/Z2z2/2ds9f9tcPn/bW/4/2Rm8P9uce3/cnb2/250
+        9v9pbfP/b3L1/3F19f9tc/X/cHTv/4SH9P+GifT/hYf2/4WG9/+Eh/b/hYj1/4SH9v9fZu7/S1f2/0xY
+        +P9LWPn/RVH0/0hV9v9JWPf/SFb2/1lh7/9ucvT/bXH1/2ps9f9rb/X/cXT3/3F09v9oa+7/bW7p/3Jz
+        8v9tcfL/a3D0/3J29P9vcfH/bG7y/25w7v9+f/H/gILy/4CC8/+ChPT/foHy/3+B8f98fvH/WWDt/0RQ
+        8/9FUfP/RFDz/0JN9f9DT/T/RlL0/0VR8/9WXe3/bG7y/2ht8v9na/L/ZWjz/2dr8/9na/P/Y2js/3Jz
+        7f9zdfb/cHL2/3N29f9zdvP/cnT1/3F29f9ydvD/f4P1/4GE9v+BhfX/gIPy/4KE9f+ChfT/gYT1/1xj
+        8P9DUff/RFL4/0JR9/9GVvf/RFT4/0RR+f9DT/j/Vl3w/25w9f9pbfT/am/z/2lt9v9na/b/Z2v3/2No
+        8P99gO//gIH4/36A9/9+f/b/fH72/3p99/96f/b/eH3x/4KG9f+EiPb/hYj3/4eK9/+Hi/b/hor1/4WJ
+        9v9fZ/D/RlT5/0ZV+v9GVPn/SVj3/0hW+P9FUvr/Q1H5/1lh8f9zdfX/cXP1/3J19v92efb/cnX3/3B0
+        +P9na+//hYno/42Q8f+JjPH/hYfx/4SF8f+GifH/hIfw/36B6f+HivD/iYzw/4iL8P+Ii/D/iIvw/4mM
+        8P+Hi/D/ZW3r/1pl8v9bZfL/U2Dx/1Ri8f9SYPH/U1/y/1Fe8v9ia+v/gobw/4KF8f98f+//fYLv/3p/
+        7/96fvH/bnLq/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAA
+</value>
+  </data>
+</root>
