@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.002.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BBEnhancedPatcherGUI", "BBEnhancedPatcherGUI.csproj", "{436114C9-4CB3-440E-961B-C06B086CE906}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{436114C9-4CB3-440E-961B-C06B086CE906}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{436114C9-4CB3-440E-961B-C06B086CE906}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{436114C9-4CB3-440E-961B-C06B086CE906}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{436114C9-4CB3-440E-961B-C06B086CE906}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A15A3B64-F504-42C3-8D06-CAE1718D73C2}
+	EndGlobalSection
+EndGlobal
