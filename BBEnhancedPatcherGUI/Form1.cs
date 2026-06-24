@@ -1878,9 +1878,11 @@ namespace BBEnhancedPatcherGUI
                         newIds.Add(sourceFile.ID);
                         targetBnd.Files.Add(sourceFile);
                     }
+                    sourceBnd.Dispose();
                 }
                 string outputFilePath = Path.Combine(outputPath, "sfx", targetName);
                 targetBnd.Write(outputFilePath);
+                targetBnd.Dispose();
             }
         }
 
@@ -1983,6 +1985,7 @@ namespace BBEnhancedPatcherGUI
                 }
                 string animDestPath = Path.Combine(moddedPath, $"{externalFileName}.anibnd.dcx");
                 bnd.Write(animDestPath);
+                bnd.Dispose();
             }
         }
 
@@ -2108,6 +2111,7 @@ namespace BBEnhancedPatcherGUI
                         Directory.CreateDirectory(destFolder);
                     }
                     destBnd.Write(Path.Combine(destFolder, $"{destMapName}.luabnd.dcx"));
+                    destBnd.Dispose();
                 }
             }
             UpdateProgressBars(1, featureIndex);
@@ -2133,6 +2137,7 @@ namespace BBEnhancedPatcherGUI
 
         void CombineFolders(int featureIndex)
         {
+            DisplayText("Copying other mod files");
             (string tempPath, bool _) = GetRelativeFilePath("GAME FILES", "dvdroot_ps4-temp");
             if (modsPath == "")
             {
