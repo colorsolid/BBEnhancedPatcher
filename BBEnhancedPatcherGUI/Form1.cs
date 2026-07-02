@@ -588,7 +588,6 @@ namespace BBEnhancedPatcherGUI
                                     MSBB.Event.SFX newSfx = ConstructSFX(item);
                                     if (msb.Events.SFX.FirstOrDefault(sfx => sfx.Name == newSfx.Name) == null)
                                     {
-                                        Console.WriteLine($"ADD SFX {newSfx.Name}");
                                         msb.Events.SFX.Add(newSfx);
                                     }
                                     else
@@ -1792,26 +1791,26 @@ namespace BBEnhancedPatcherGUI
                         {
                             int id = int.Parse(item["ID"].ToString());
                             FMG.Entry? entry = fmg.Entries.Where(e => e.ID == id).FirstOrDefault();
-                            if (entry == null)
+                            string text = item["Text"].ToString();
+                            if (languageDict.ContainsKey(filename))
                             {
-                                string text = item["Text"].ToString();
-                                if (languageDict.ContainsKey(filename))
+                                foreach (Dictionary<string, dynamic> dictEntry in languageDict[filename])
                                 {
-                                    foreach (Dictionary<string, dynamic> dictEntry in languageDict[filename])
+                                    int entryId = JsonSerializer.Deserialize<int>(dictEntry["ID"]);
+                                    if (entryId == id)
                                     {
-                                        int entryId = JsonSerializer.Deserialize<int>(dictEntry["ID"]);
-                                        if (entryId == id)
-                                        {
-                                            text = JsonSerializer.Deserialize<string>(dictEntry["Text"]);
-                                        }
+                                        text = JsonSerializer.Deserialize<string>(dictEntry["Text"]);
                                     }
                                 }
+                            }
+                            if (entry == null)
+                            {
                                 entry = new FMG.Entry(id, text);
                                 fmg.Entries.Add(entry);
                             }
                             else
                             {
-                                entry.Text = item["Text"].ToString();
+                                entry.Text = text;
                             }
                         }
                         file.Bytes = fmg.Write();
