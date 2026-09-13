@@ -79,8 +79,11 @@ namespace BBEnhancedPatcherGUI
         private Dictionary<string, List<string>> paramCellsGeneral = [];
         private Dictionary<string, List<string>> argTypes = [];
 
+        string? defaultPathOverride = null;
+
         public MainForm()
         {
+            SetDefaultPathOverride();
             try
             {
                 (string emevdFunctionsPath, bool _) = GetRelativeFilePath(true, "_data", "emevd_functions.json");
@@ -106,6 +109,19 @@ namespace BBEnhancedPatcherGUI
                 includeGemsCheckbox.Visible = true;
                 gemsInfoLink.Visible = true;
             }
+        }
+        void SetDefaultPathOverride()
+        {
+            string overrideName = "path_override.txt";
+            if (File.Exists(overrideName))
+            {
+                string path = File.ReadAllText(overrideName).Trim();
+                if (Directory.Exists(path))
+                {
+                    defaultPathOverride = path;
+                }
+            }
+            Console.WriteLine(defaultPathOverride);
         }
 
         private void LoadSettings(object sender, EventArgs e)
@@ -235,7 +251,7 @@ namespace BBEnhancedPatcherGUI
         (string path, bool exists) GetRelativeFilePath(bool shouldThrow, bool shouldNotify = true, params string[] pathParts)
         {
             bool exists = false;
-            string path = Path.Combine(new[] { Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location) }.Concat(pathParts).ToArray()!);
+            string path = Path.Combine(new[] { defaultPathOverride ?? Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location) }.Concat(pathParts).ToArray()!);
             exists = Path.Exists(path);
             if (!exists)
             {
@@ -249,6 +265,7 @@ namespace BBEnhancedPatcherGUI
                     DisplayConsoleError("File not found: " + path, "warning");
                 }
             }
+            Console.WriteLine(path);
             return (path, exists);
         }
 
@@ -1027,16 +1044,21 @@ namespace BBEnhancedPatcherGUI
                                 // if fogwall rotation is 0 or 180, set respawn z to same as fogwall, x same as trigger
                                 // if fogwall rotation is 90 or 270, set respawn x to same as fogwall, z same as trigger
                                 int fogWallRotation = NormalizeDegree(entranceFogWall.Rotation.Y);
+
+                                float yOffset = 0.3f;
+
+                                float rematchDist = 3.0f;
                                 Vector3 rematchRegionPosition = new Vector3(
-                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.X : bossTriggerRegion.Position.X,
-                                    entranceFogWall.Position.Y + 0.5F,
-                                    fogWallRotation == 0 || fogWallRotation == 180 ? bossTriggerRegion.Position.Z : entranceFogWall.Position.Z
+                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.X : entranceFogWall.Position.X + (entranceFogWall.Position.X > bossTriggerRegion.Position.X ? -rematchDist : rematchDist),
+                                    entranceFogWall.Position.Y + yOffset,
+                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.Z + (entranceFogWall.Position.Z > bossTriggerRegion.Position.Z ? -rematchDist : rematchDist) : entranceFogWall.Position.Z
                                 );
 
+                                float returnDist = 2.0f;
                                 Vector3 bossReturnRegionPosition = new Vector3(
-                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.X : entranceFogWall.Position.X + (entranceFogWall.Position.X > bossTriggerRegion.Position.X ? 2 : -2),
-                                    entranceFogWall.Position.Y + 0.5F,
-                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.Z + (entranceFogWall.Position.Z > bossTriggerRegion.Position.Z ? 2 : -2) : entranceFogWall.Position.Z
+                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.X : entranceFogWall.Position.X + (entranceFogWall.Position.X > bossTriggerRegion.Position.X ? returnDist : -returnDist),
+                                    entranceFogWall.Position.Y + yOffset,
+                                    fogWallRotation == 0 || fogWallRotation == 180 ? entranceFogWall.Position.Z + (entranceFogWall.Position.Z > bossTriggerRegion.Position.Z ? returnDist : -returnDist) : entranceFogWall.Position.Z
                                 );
 
                                 Vector3 rematchRegionRotation = new Vector3(0, 0, 0);
@@ -1053,13 +1075,23 @@ namespace BBEnhancedPatcherGUI
                                     rematchRegionRotation[1] = 180F;
                                 }
 
-                                MSBB.Region bossRematchRegion = new MSBB.Region
+                                string spawnPointName = $"【BBE】boss_rematch {{{bossOffset}}}";
+
+                                var bossRematchRegion = new MSBB.Region
                                 {
-                                    Name = $"【BBE】boss_rematch {{{bossOffset}}}",
-                                    EntityID = 2906950 + lampIndex,
+                                    Name = spawnPointName,
+                                    EntityID = -1,
                                     Shape = new MSB.Shape.Point(),
                                     Position = rematchRegionPosition,
                                     Rotation = rematchRegionRotation,
+                                };
+
+                                var rematchSpawnPoint = new MSBB.Event.SpawnPoint
+                                {
+                                    Name = $"【BBE】boss_rematch_spawn {{{bossOffset}}}",
+                                    EntityID = 2906950 + lampIndex,
+                                    EventID = 1000 + bossOffset,
+                                    SpawnPointName = spawnPointName,
                                 };
 
                                 MSBB.Region bossReturnRegion = new MSBB.Region
@@ -1073,6 +1105,8 @@ namespace BBEnhancedPatcherGUI
 
                                 regions.Add(bossRematchRegion);
                                 regions.Add(bossReturnRegion);
+                                msb.Events.SpawnPoints.Add(rematchSpawnPoint);
+
                                 bossOffset++;
                             }
                             while (false);
